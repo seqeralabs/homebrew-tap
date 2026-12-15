@@ -1,11 +1,11 @@
-# Generated with JReleaser 1.27.0 at 2026-12-08T13:00:32.082046355Z
+# Generated with JReleaser 1.27.0 at 2026-12-15T16:19:00.529947177Z
 
 class TwJar < Formula
   desc "Tower CLI"
   homepage "https://github.com/seqeralabs/tower-cli"
-  url "https://github.com/seqeralabs/tower-cli/releases/download/v0.43.1/tw-jar.jar", :using => :nounzip
-  version "0.43.1"
-  sha256 "e3248a9c5a0277392705cf49f9447435a572d81d77441e2754d31c3874b461fd"
+  url "https://github.com/seqeralabs/tower-cli/releases/download/v0.44.0/tw-jar.jar", :using => :nounzip
+  version "0.44.0"
+  sha256 "228d8eb22d5c971c5a30e0d4206145920bafd7a94e0e01503efbe6a557072ab8"
   license "MPL-2.0"
 
   depends_on "openjdk@11"
@@ -25,6 +25,6 @@ class TwJar < Formula
 
   test do
     output = shell_output("#{bin}/tw-jar --version")
-    assert_match "0.43.1", output
+    assert_match "0.44.0", output
   end
 end
